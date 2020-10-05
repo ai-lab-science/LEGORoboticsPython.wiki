@@ -1,3 +1,4 @@
+ 
  [Dokumentation](Dokumentation)
 
  [Getting Started](Getting-Started)
@@ -20,6 +21,9 @@
    [Inertial Measurement Unit](Inertial-Measurement-Unit)
 
    [Time-of-Flight Sensor](Time-of-Flight-Sensor)
+
+<br/>
+<br/>
 
  [Bekannte Probleme](Bekannte-Probleme)
 
