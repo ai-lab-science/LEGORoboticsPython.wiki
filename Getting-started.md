@@ -9,7 +9,7 @@
 
 <a name="vscode"></a>
 ## Visual Studio Code Interface
-<img src="Anleitungen/assets/Interface.png" width="300">
+<img src="https://github.com/rueckert/LEGORoboticsPython/Anleitungen/assets/Interface.png" width="300">
 
 <a name="start"></a>
 
