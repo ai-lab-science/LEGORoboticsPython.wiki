@@ -4,7 +4,7 @@
 
 <a name="workshop"></a>
 ## Hinweis zum Workshop 2020
-**Visual Studio Code muss auf den Schulrechnern über die Verknüpfung auf dem Desktop gestartet werden. Anonsten wird die notwendige Erweiterung nicht geladen.**
+**Visual Studio Code muss auf den Schulrechnern über die Verknüpfung auf dem Desktop gestartet werden. Ansonsten wird die notwendige Erweiterung nicht geladen.**
 
 
 <a name="vscode"></a>
