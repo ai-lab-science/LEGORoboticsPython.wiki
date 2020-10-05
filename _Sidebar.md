@@ -1,4 +1,4 @@
-* [Installation und Dokumentation](#installation)
+* [Dokumentation](Dokumentation)
 * [Voraussetzung](#Voraussetzung)
 * [Hinweis zum Workshop 2020](#workshop)
 * [Visual Studio Code Interface](#vscode)
