@@ -4,7 +4,7 @@
 
  [Konsolenausgabe](Konsolenausgabe)
 
- [Brick Funktionen](#Brick-Funktionen)
+ [Brick Funktionen](Brick-Funktionen)
 
  [Motoren](Motoren)
 
@@ -21,6 +21,6 @@
 
    [Time-of-Flight Sensor](Time-of-Flight-Sensor)
 
-* [Bekannte Probleme](Bekannte-Probleme)
+ [Bekannte Probleme](Bekannte-Probleme)
 
-* [Wochenplan](Wochenplan)
+ [Wochenplan](Wochenplan)
