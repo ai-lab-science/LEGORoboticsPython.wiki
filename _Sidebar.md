@@ -1,5 +1,5 @@
 * [Dokumentation](Dokumentation)
-* [Voraussetzung](#Voraussetzung)
+* [Getting Started](Getting-Started)
 * [Hinweis zum Workshop 2020](#workshop)
 * [Visual Studio Code Interface](#vscode)
 * [Getting started](#start)
