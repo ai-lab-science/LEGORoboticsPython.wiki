@@ -1,6 +1,8 @@
  
  [Dokumentation](Dokumentation)
 
+ [Challenges](Challenges)
+
  [Getting Started](Getting-Started)
 
  [Konsolenausgabe](Konsolenausgabe)
