@@ -9,7 +9,7 @@
 
 <a name="vscode"></a>
 ## Visual Studio Code Interface
-<img src="https://github.com/rueckert/LEGORoboticsPython/Anleitungen/assets/Interface.png" width="300">
+<img src="https://raw.githubusercontent.com/rueckert/LEGORoboticsPython/master/Anleitungen/assets/Interface.png" width="300">
 
 <a name="start"></a>
 
@@ -17,41 +17,41 @@
 ### Verbindung herstellen
 Durch die EV3 MicroPython Erweiterung kann man mit dem EV3DEV Device Browser in Visual Studio Code eine Verbindung mit dem EV3 herstellen.
 
-<img src="Anleitungen/assets/ConnectGuide1.png" width="300">
+<img src="https://raw.githubusercontent.com/rueckert/LEGORoboticsPython/master/Anleitungen/assets/ConnectGuide1.png" width="300">
 
 #### USB
 Wenn der EV3 über USB verbunden ist, sollte er automatisch erkannt werden. Falls er nicht erkannt wird, kann man über `I don't see my device` die IP-Adresse angeben, die im EV3 in dem Tethering Menü angezeigt wird(Normalerweise 192.168.0.1). Wenn weiterhin Verbindungsprobleme auftreten, sollte in den Netzwerkeinstellungen des EV3s die Option `Tethering gadget`aktiviert werden.
 
-<img src="Anleitungen/assets/ConnectGuide2.png" width="400">
+<img src="https://raw.githubusercontent.com/rueckert/LEGORoboticsPython/master/Anleitungen/assets/ConnectGuide2.png" width="400">
 
 #### WLAN
 Um den EV3 über WLAN zu verbinden muss der PC und der EV3 im gleichen Netzwerk sein. Auf dem EV3 kann man sich einfach über das Interface verbinden:
 
-<img src="Anleitungen/assets/WLANGuide1.png" width="150"><img src="Anleitungen/assets/WLANGuide2.png" width="150"><img src="Anleitungen/assets/WLANGuide3.png" width="150"><img src="Anleitungen/assets/WLANGuide4.png" width="150"><img src="Anleitungen/assets/WLANGuide7.png" width="150">
+<img src="https://raw.githubusercontent.com/rueckert/LEGORoboticsPython/master/Anleitungen/assets/WLANGuide1.png" width="150"><img src="https://raw.githubusercontent.com/rueckert/LEGORoboticsPython/master/Anleitungen/assets/WLANGuide2.png" width="150"><img src="https://raw.githubusercontent.com/rueckert/LEGORoboticsPython/master/Anleitungen/assets/WLANGuide3.png" width="150"><img src="https://raw.githubusercontent.com/rueckert/LEGORoboticsPython/master/Anleitungen/assets/WLANGuide4.png" width="150"><img src="https://raw.githubusercontent.com/rueckert/LEGORoboticsPython/master/Anleitungen/assets/WLANGuide7.png" width="150">
 
 Falls der EV3 weiterhin nicht automatisch erkannt wird, gehe in Visual Studio Code auf `I don't see my device` und gebe anschließend einen Namen für die Verbindung und die IP-Adresse des EV3 an. 
 
-<img src="Anleitungen/assets/WLANGuide6.png" width="400">
+<img src="https://raw.githubusercontent.com/rueckert/LEGORoboticsPython/master/Anleitungen/assets/WLANGuide6.png" width="400">
 
 Die IP-Adresse wird in der oberen, linken Ecke des Menüs angezeigt.
 
-<img src="Anleitungen/assets/WLANGuide8.png" width="150">
+<img src="https://raw.githubusercontent.com/rueckert/LEGORoboticsPython/master/Anleitungen/assets/WLANGuide8.png" width="150">
 
 <a name="new_project"></a>
 ### Neues Projekt erstellen
 Ein neues Projekt kann man erstellen, indem man auf die EV3 Erweiterung klickt und `Create a new project` auswählt.
 
-<img src="Anleitungen/assets/NewProject.png" width="200">
+<img src="https://raw.githubusercontent.com/rueckert/LEGORoboticsPython/master/Anleitungen/assets/NewProject.png" width="200">
 In dem neu erstellten Projekt wird automatisch eine main.py Datei angelegt die alle wichtigen Klassen importiert und einen Piepton spielt. Wenn man sich also später keine Gedanken darüber machen möchte welche Klassen man importiert, kann man in jeder Klasse einfach wie in der main.py alles Wichtige importieren:
 
 ```
-from pybricks import ev3brick as brick
+from pybricks.hubs import EV3Brick
 from pybricks.ev3devices import (Motor, TouchSensor, ColorSensor,
                                  InfraredSensor, UltrasonicSensor, GyroSensor)
-from pybricks.parameters import (Port, Stop, Direction, Button, Color,
-                                 SoundFile, ImageFile, Align)
-from pybricks.tools import print, wait, StopWatch
-from pybricks.robotics import DriveBase 
+from pybricks.parameters import Port, Stop, Direction, Button, Color
+from pybricks.tools import wait, StopWatch, DataLog
+from pybricks.robotics import DriveBase
+from pybricks.media.ev3dev import SoundFile, ImageFile
 ```
 
 In der ersten Zeile von jedem Python-Skript muss angegeben werden, welche Version von Python benutzt wird. In diesem Fall ist das also: 
