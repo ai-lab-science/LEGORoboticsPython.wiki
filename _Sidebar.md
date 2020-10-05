@@ -10,20 +10,17 @@
  [Motoren](Motoren)
 
 ## Sensoren
-   [Berührungssensor](Berührungssensor)
+*   [Berührungssensor](Berührungssensor)
 
-   [Ultraschallsensor](Ultraschallsensor)
+*   [Ultraschallsensor](Ultraschallsensor)
 
-   [Gyrosensor](Gyrosensor)
+*   [Gyrosensor](Gyrosensor)
 
-   [Farbsensor](Farbsensor)
+*   [Farbsensor](Farbsensor)
 
-   [Inertial Measurement Unit](Inertial-Measurement-Unit)
+*   [Inertial Measurement Unit](Inertial-Measurement-Unit)
 
-   [Time-of-Flight Sensor](Time-of-Flight-Sensor)
-
-<br/>
-<br/>
+*   [Time-of-Flight Sensor](Time-of-Flight-Sensor)
 
  [Bekannte Probleme](Bekannte-Probleme)
 
