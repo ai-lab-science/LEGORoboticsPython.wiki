@@ -1,22 +1,26 @@
-* [Dokumentation](Dokumentation)
-* [Getting Started](Getting-Started)
-* [Hinweis zum Workshop 2020](#workshop)
-* [Visual Studio Code Interface](#vscode)
-* [Getting started](#start)
-  * [Verbindung herstellen](#connection)
-    * [USB](#USB)
-    * [WLAN](#WLAN)
-  * [Neues Projekt erstellen](#new_project)
-  * [Programm ausführen](#execute_program)
-* [Konsolenausgabe](#Konsolenausgabe)
-* [Brick Funktionen](#other_functions)
-* [Motoren](#Motoren)
-* [Sensoren](#Sensoren)
-  * [Berührungssensor](#Berührungssensor)
-  * [Ultraschallsensor](#Ultraschallsensor)
-  * [Gyrosensor](#Gyrosensor)
-  * [Farbsensor](#Farbsensor)
-  * [Inertial Measurement Unit](#imu)
-  * [Time-of-Flight Sensor](#tof)
-* [EV3 Boot Probleme](#boot_problems)
-* [Wochenplan/Templates](#templates)
+ [Dokumentation](Dokumentation)
+
+ [Getting Started](Getting-Started)
+
+ [Konsolenausgabe](Konsolenausgabe)
+
+ [Brick Funktionen](#Brick-Funktionen)
+
+ [Motoren](Motoren)
+
+## Sensoren
+   [Berührungssensor](Berührungssensor)
+
+   [Ultraschallsensor](Ultraschallsensor)
+
+   [Gyrosensor](Gyrosensor)
+
+   [Farbsensor](Farbsensor)
+
+   [Inertial Measurement Unit](Inertial-Measurement-Unit)
+
+   [Time-of-Flight Sensor](Time-of-Flight-Sensor)
+
+* [Bekannte Probleme](Bekannte-Probleme)
+
+* [Wochenplan](Wochenplan)
