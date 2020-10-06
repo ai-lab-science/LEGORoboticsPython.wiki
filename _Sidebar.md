@@ -1,15 +1,16 @@
  
  [Dokumentation](Dokumentation)
 
- [Challenges](Challenges)
-
  [Getting Started](Getting-Started)
 
- [Konsolenausgabe](Konsolenausgabe)
-
- [Brick Funktionen](Brick-Funktionen)
-
- [Motoren](Motoren)
+## Brick Funktionen 
+* [Konsolenausgabe](Konsolenausgabe)
+* [Display](Display)
+* [Buttons](Buttons)
+* [Lautsprecher](Lautsprecher)
+  
+## Motoren
+* [Motoren](Motoren)
 
 ## Sensoren
 *   [Berührungssensor](Berührungssensor)
@@ -24,6 +25,11 @@
 
 *   [Time-of-Flight Sensor](Time-of-Flight-Sensor)
 
- [Bekannte Probleme](Bekannte-Probleme)
 
- [Wochenplan](Wochenplan)
+## Workshop 2020
+
+* [Wochenplan](Wochenplan)
+
+* [Challenges](Challenges)
+
+ [Bekannte Probleme](Bekannte-Probleme)
