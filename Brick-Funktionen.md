@@ -1,4 +1,4 @@
-Der EV3 verfügt über ein Display und einen Lautsprecher. Das ist ebenfalls sehr nützlich um auszugeben an welcher Stelle im Programm er sich gerade befindet. Am einfachsten lässt sich das Display über `screen.print()` und der Lautsprecher über `speaker.beep()` ansprechen.  Bilder können über die `Image`-Klasse geladen werden und über `screen.load_image` gezeichnet werden. Das Laden der Bilder von der SD-Karte kann etwas dauern, also sollte es möglichst nicht in einer Schleife ausgeführt werden.
+Der EV3 verfügt über ein Display und einen Lautsprecher. Das ist ebenfalls sehr nützlich u und der Lautsprecher über `speaker.beep()` ansprechen.  
 
 ## Buttons
 Die Tasten des EV3 sind sehr nützlich um beispielsweise das Programm zu beenden oder Parameter des Programms während der Laufzeit zu verändern. Die aktivierten Tasten kann man durch `buttons.pressed()` bekommen. Mögliche Buttons sind: `DOWN, LEFT, CENTER, RIGHT, UP`.
@@ -22,7 +22,9 @@ while not Button.DOWN in ev3.buttons.pressed():
 
 ````
 
-## Display 
+## Display
+Genauso wie die Konsolenausgabe kann das Display genutzt werden um Zwischenausgaben zu machen. Dafür gibt es die Funktion `screen.print()`.
+Bilder können über die `Image`-Klasse geladen werden und über `screen.load_image` gezeichnet werden. Das Laden der Bilder von der SD-Karte kann etwas dauern, also sollte es möglichst nicht in einer Schleife ausgeführt werden.
 ````
 #Zeige den Text "Hallo" auf dem Display
 ev3.screen.print("Hallo")
@@ -52,7 +54,7 @@ ev3.screen.load_image(image2)
 ev3.light.on(Color.RED)
 ````
 ## Lautsprechausgabe
-
+Der Lautsprecher kann genutzt werden um Töne zu spielen(`speaker.beep()`) oder um Sprachausgaben zu machen(`speaker.say()`). Für die Sprachausgabe sollte die Ausgabesprache mit `set_speech_options('de')` eingestellt werden. Die Lautstärke kann über `set_volume()` festgelegt werden. Außerdem können über `speaker.play_file()` andere Sound-Dateien abgespielt werden.
 ````
 #Spiele einen Ton
 ev3.speaker.beep()
