@@ -1,4 +1,4 @@
-Solange der EV3 mit dem Computer verbunden ist, lassen sich Konsolenausgaben machen. Dies ist sehr wichtig, da es ohne Zwischenausgaben sehr schwer ist zu erkennen an welcher Stelle im Programm der EV3 gerade ist. Dies funktioniert über `print`.
+Solange der EV3 mit dem Computer verbunden ist, lassen sich Konsolenausgaben machen. Dies ist sehr wichtig, da es ohne Zwischenausgaben sehr schwer ist zu erkennen, an welcher Stelle im Programm der EV3 gerade ist. Dies funktioniert über `print`.
 ````
 # Gibt "hello world" in der Konsole aus. Die Anführungszeichen sind notwendig 
 # um zu Kennzeichnen, dass es sich um einen String (Wort) handelt
