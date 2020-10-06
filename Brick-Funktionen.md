@@ -1,5 +1,7 @@
-Der EV3 verfügt über ein Display und einen Lautsprecher. Das ist ebenfalls sehr nützlich um auszugeben an welcher Stelle im Programm er sich gerade befindet. Am einfachsten lässt sich das Display über `screen.print()` und der Lautsprecher über `speaker.beep()` ansprechen. Die Tasten des EV3 sind sehr nützlich um beispielsweise das Programm zu beenden oder Parameter des Programms während der Laufzeit zu verändern. Die aktivierten Tasten kann man durch `buttons.pressed()` bekommen. Mögliche Buttons sind: `DOWN, LEFT, CENTER, RIGHT, UP`. Bilder können über die `Image`-Klasse geladen werden und über `screen.load_image` gezeichnet werden. Das Laden der Bilder von der SD-Karte kann etwas dauern, also sollte es möglichst nicht in einer Schleife ausgeführt werden.
+Der EV3 verfügt über ein Display und einen Lautsprecher. Das ist ebenfalls sehr nützlich um auszugeben an welcher Stelle im Programm er sich gerade befindet. Am einfachsten lässt sich das Display über `screen.print()` und der Lautsprecher über `speaker.beep()` ansprechen.  Bilder können über die `Image`-Klasse geladen werden und über `screen.load_image` gezeichnet werden. Das Laden der Bilder von der SD-Karte kann etwas dauern, also sollte es möglichst nicht in einer Schleife ausgeführt werden.
 
+## Buttons
+Die Tasten des EV3 sind sehr nützlich um beispielsweise das Programm zu beenden oder Parameter des Programms während der Laufzeit zu verändern. Die aktivierten Tasten kann man durch `buttons.pressed()` bekommen. Mögliche Buttons sind: `DOWN, LEFT, CENTER, RIGHT, UP`.
 ````
 #!/usr/bin/env pybricks-micropython
 from pybricks.hubs import EV3Brick
@@ -14,9 +16,14 @@ ev3 =EV3Brick()
 #Püfe ob der untere Button gedrückt wurde
 down_pressed = Button.DOWN in ev3.buttons.pressed()
 
-#Spiele einen Ton
-ev3.speaker.beep()
+#Führe eine Schleife so lange aus, bis der untere Button gedrückt wurde
+while not Button.DOWN in ev3.buttons.pressed():
+    print('Warte auf Button.DOWN')
 
+````
+
+## Display 
+````
 #Zeige den Text "Hallo" auf dem Display
 ev3.screen.print("Hallo")
 
@@ -43,4 +50,22 @@ ev3.screen.load_image(image2)
 
 # Stelle das Statuslicht auf Rot
 ev3.light.on(Color.RED)
+````
+## Lautsprechausgabe
+
+````
+#Spiele einen Ton
+ev3.speaker.beep()
+
+# Die Sprachausgabe des EV3s auf Deutsch stellen. 
+# Für Ausgaben in Englisch kann dieser Schritt weggelassen werden
+ev3.speaker.set_speech_options('de')
+
+# Der übergebene Text wird über die Lautsprecher mit text-to-speech ausgegeben
+ev3.speaker.say("Das ist ein Test")
+
+# Stelle die Lautstärke auf 20%
+ev3.speaker.set_volume(20)
+
+ev3.speaker.say("Jetzt spreche ich leiser")
 ````
