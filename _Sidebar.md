@@ -24,7 +24,7 @@
 *   [Inertial Measurement Unit](Inertial-Measurement-Unit)
 
 *   [Time-of-Flight Sensor](Time-of-Flight-Sensor)
-*   [Kamera](Pixy 2 Kamera)
+*   [Pixy 2 Kamera](Kamera)
 
 
 ## Workshop 2020
