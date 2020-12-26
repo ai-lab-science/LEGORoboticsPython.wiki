@@ -1,1 +1,1 @@
-[https://education.lego.com/de-de/product-resources/mindstorms-ev3/downloads/bauanleitungen-programmbeschreibungen#bauanleitung-f%C3%BCr-den-robot-educator]Bauanleitung für den Robot Educator
+[Bauanleitung für den Robot Educator](https://education.lego.com/de-de/product-resources/mindstorms-ev3/downloads/bauanleitungen-programmbeschreibungen#bauanleitung-f%C3%BCr-den-robot-educator)
