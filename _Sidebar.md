@@ -33,4 +33,6 @@
 
 * [Challenges](Challenges)
 
+* [Bauanleitung](Bauanleitung)
+
  [Bekannte Probleme](Bekannte-Probleme)
