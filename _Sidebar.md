@@ -1,5 +1,7 @@
 ## Getting Started
-[Dokumentation](Dokumentation)
+* [Voraussetzung](#voraussetzung) 
+* [Hinweis zum Workshop 2020](#hinweis-zum-workshop-2020)
+* [Dokumentation](Dokumentation)
 
 ## Brick Funktionen 
 * [Konsolenausgabe](Konsolenausgabe)
