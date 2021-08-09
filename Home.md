@@ -1,6 +1,6 @@
 Tools und Demos für die Python-Entwicklung mit dem Lego Mindstorm EV3 und EV3Dev
 
-## [Getting Started](Getting-Started)
+## Getting Started
 ### Voraussetzung
 * Visual Studio Code mit der Erweiterung [LEGO® MINDSTORMS® EV3 MicroPython](https://marketplace.visualstudio.com/items?itemName=lego-education.ev3-micropython)
 * Einen EV3 mit einer microSD-Karte worauf das [Micropython Image](https://education.lego.com/en-us/support/mindstorms-ev3/python-for-ev3) installiert ist
