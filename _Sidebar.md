@@ -1,7 +1,5 @@
- 
- [Dokumentation](Dokumentation)
-
- [Getting Started](Getting-Started)
+## Getting Started
+[Dokumentation](Dokumentation)
 
 ## Brick Funktionen 
 * [Konsolenausgabe](Konsolenausgabe)
