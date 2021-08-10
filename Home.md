@@ -7,7 +7,7 @@
 + [Bauanleitung](Bauanleitung)
 </details>
 
-<details>
+<details open>
 <summary> Hardware-Komponenten </summary>
 
 +  EV3 Brick 
