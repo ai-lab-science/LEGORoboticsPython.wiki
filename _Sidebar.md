@@ -1,4 +1,4 @@
-## Getting Started
+##Getting Started
 * [Voraussetzung](#voraussetzung) 
 * [Hinweis zum Workshop 2020](#hinweis-zum-workshop-2020)
 * [Visual Studio Code Interface](#visual-studio-code-interface)
