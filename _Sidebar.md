@@ -1,4 +1,4 @@
-## Inhalt
+## Overview
 <details open>
 <summary> Workshop 2020 </summary>
 
