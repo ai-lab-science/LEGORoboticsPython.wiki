@@ -1,4 +1,4 @@
-## Wochenplan
+## Workshop 2020: Wochenplan
 Zeiten | [Montag](#montag-hiderniserkennung) | Dienstag | Mittwoch | Donnerstag | Freitag 
 --- | :----: | :----: | :----: | :----: | :----:
 08:00 - 10:30 | Vorstellung & [Python-Einführung](https://docs.google.com/presentation/d/1aI6rTUCZh44TUXAJdzgp6wt7Sxh3pLjRxMZmbWnKNWI/edit?usp=sharing) | Vortrag (Mapping & Localization) | Vortrag ([Navigation & Pfadplanung](https://docs.google.com/presentation/d/15HOqA70Mrh6I3eP-UNab66Sg0sgeqOG2uSebm-xTIYQ/edit?usp=sharing)) | Vortrag ([ROS](https://docs.google.com/presentation/d/1mzba1aMzlgfBEHp9-xDc4uGmQFEtLgeebZmmHCTofZc/edit?usp=sharing))| Vortrag ([Robotisches Lernen](https://docs.google.com/presentation/d/1kzirkYxHd4R91Nvk_e-gbj4pw4vbls22fDNMHgNzaEQ/edit?usp=sharing))
