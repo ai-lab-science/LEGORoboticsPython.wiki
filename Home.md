@@ -11,10 +11,9 @@ Am ersten Tag beginnt der Workshop mit einer Vorstellungsrunde. Anschließend er
 Danach werden die Roboter-Fahrzeuge optisch nach der belieben zusammengebaut. Wichtig für die erste Aufgabe ist die Monatge eines Ultraschallsensors an der Vorderseite des Roboters. Hierbei haben alle Roboter einen Differentialantrieb mit zwei Motoren.
 
 Nach der Einarbeitung mit dem Ultraschallsensor, soll die erste Challenge der Woch implementiert werden. Das Ziel besteht darin, so schnell wie möglich gerade an ein Hindernis (z.B. eine Wand) heran zu fahren und dabei mit dem kleinsten Abstand dazu stehen zu bleiben.
-Als Unterstützung ist ein [Template](https://github.com/ai-lab-science/LEGORoboticsPython/blob/master/Templates/python_intro.py) gegeben, welches beschreibt welche Funktionaliät wo implementiert werden soll.
-
 
 ## Dienstag
+Am Dienstag startet der Tag mit einem Vortrag zum Thema Mapping & Localization. Darauffolgt eine Einführung zu den Farbsensoren 
 
 ## Mittwoch
 
