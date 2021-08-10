@@ -2,7 +2,7 @@
 <details open>
 <summary> Workshop 2020 </summary>
 
-+ [Wochenplan](Wochenplan)
++ [Wochenplan](#workshop-2020-wochenplan)
 + [Challenges](Challenges)
 + [Bauanleitung](Bauanleitung)
 </details>
