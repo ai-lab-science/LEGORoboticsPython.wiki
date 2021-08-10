@@ -1,10 +1,17 @@
+## Übersicht
 Zeiten | Montag | Dienstag | Mittwoch | Donnerstag | Freitag 
 --- | --- | --- | --- | --- | ---
 08:00 - 10:30 | Vorstellung & [Python-Einführung](https://docs.google.com/presentation/d/1aI6rTUCZh44TUXAJdzgp6wt7Sxh3pLjRxMZmbWnKNWI/edit?usp=sharing) | Vortrag (Mapping & Localization) | Vortrag ([Navigation & Pfadplanung](https://docs.google.com/presentation/d/15HOqA70Mrh6I3eP-UNab66Sg0sgeqOG2uSebm-xTIYQ/edit?usp=sharing)) | Vortrag: [ROS](https://docs.google.com/presentation/d/1mzba1aMzlgfBEHp9-xDc4uGmQFEtLgeebZmmHCTofZc/edit?usp=sharing) | Vortrag: [Robotisches Lernen](https://docs.google.com/presentation/d/1kzirkYxHd4R91Nvk_e-gbj4pw4vbls22fDNMHgNzaEQ/edit?usp=sharing)
-11:00 - 16:00 |[Hinderniserkennung](https://github.com/rueckert/LEGORoboticsPython/blob/master/Videos/MontagWorkshop.mp4)|[Zustandsautomat](https://github.com/rueckert/LEGORoboticsPython/blob/master/Videos/DienstagWorkshop.mp4)| [Regelung und Line Following](https://github.com/rueckert/LEGORoboticsPython/blob/master/Videos/MittwochWorkshop.mp4) | [Objekte sortieren mit Computer Vision](https://github.com/rueckert/LEGORoboticsPython/blob/master/Videos/DonnerstagWorkshop.mp4) | [Rennen / Lieferung](https://github.com/rueckert/LEGORoboticsPython/blob/master/Videos/FreitagWorkshop.mp4)
+11:00 - 16:00 |Hinderniserkennung [![Hinderniserkennung](https://github.com/ai-lab-science/LEGORoboticsPython/blob/master/Anleitungen/assets/MontagVideo.png)](https://drive.google.com/file/d/16miC_LbdQXXSJu8Ok_ctbQkq7A-MUiy1/view?usp=sharing)|Zustandsautomat [![Zustandsautomat](https://github.com/ai-lab-science/LEGORoboticsPython/blob/master/Anleitungen/assets/DienstagVideo.png)](https://drive.google.com/file/d/1EVBSovlwPIPNlhxgaUGTc53lyGWL_g_3/view?usp=sharing)| Regelung und Line Following [![Regelung und Line Following](https://github.com/ai-lab-science/LEGORoboticsPython/blob/master/Anleitungen/assets/MittwochVideo.png)](https://drive.google.com/file/d/16miC_LbdQXXSJu8Ok_ctbQkq7A-MUiy1/view?usp=sharing)| Objekte sortieren mit Computer Vision [![Objekte sortieren mit Computer Vision](https://github.com/ai-lab-science/LEGORoboticsPython/blob/master/Anleitungen/assets/DonnerstagVideo.png)](https://drive.google.com/file/d/1fyKy_T8ypc9a77Xil4mEA48L4t6CBOyY/view?usp=sharing)| [Rennen / Lieferung] [![Rennen / Lieferung](https://github.com/ai-lab-science/LEGORoboticsPython/blob/master/Anleitungen/assets/FreitagVideo.png)](https://drive.google.com/file/d/1Dk60ws0lt49y5pFs6_pSBYXz4P2GHjwr/view?usp=sharing) 
+## Montag
 
-[![Everything Is AWESOME](https://github.com/ai-lab-science/LEGORoboticsPython/blob/master/Anleitungen/assets/MontagVideo.png)](https://drive.google.com/file/d/16miC_LbdQXXSJu8Ok_ctbQkq7A-MUiy1/view?usp=sharing)
+## Dienstag
 
+## Mittwoch
+
+## Donnerstag
+
+## Freitag
 
 
 <!--
