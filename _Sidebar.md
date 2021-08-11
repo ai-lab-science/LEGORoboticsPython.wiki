@@ -3,8 +3,12 @@
 <summary> Workshop 2020 </summary>
 
 + [Wochenplan](#workshop-2020-wochenplan)
-+ [Challenges](Challenges)
-+ [Bauanleitung](Bauanleitung)
++ [Montag](#montag)
++ [Dienstag](#dienstag)
++ [Mittwoch](#mittwoch)
++ [Donnerstag](#donnerstag)
++ [Freitag](#freitag)
++ [Materialien](#materialien)
 </details>
 
 <details open>
