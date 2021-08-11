@@ -4,8 +4,6 @@ Zeiten | [Montag](#montag) | [Dienstag](#dienstag) | [Mittwoch](#mittwoch) | [Do
 ca. 3 Std | Vorstellung & [Python-Einführung](https://docs.google.com/presentation/d/1aI6rTUCZh44TUXAJdzgp6wt7Sxh3pLjRxMZmbWnKNWI/edit?usp=sharing) | Vortrag (Mapping & Localization) | Vortrag ([Navigation & Pfadplanung](https://docs.google.com/presentation/d/15HOqA70Mrh6I3eP-UNab66Sg0sgeqOG2uSebm-xTIYQ/edit?usp=sharing)) | Vortrag ([ROS](https://docs.google.com/presentation/d/1mzba1aMzlgfBEHp9-xDc4uGmQFEtLgeebZmmHCTofZc/edit?usp=sharing))| Vortrag ([Robotisches Lernen](https://docs.google.com/presentation/d/1kzirkYxHd4R91Nvk_e-gbj4pw4vbls22fDNMHgNzaEQ/edit?usp=sharing))
 ca. 5 Std |Hindernis-erkennung [![Hinderniserkennung](https://github.com/ai-lab-science/LEGORoboticsPython/blob/master/Anleitungen/assets/MontagVideo.png)](https://cps.unileoben.ac.at/wp/MontagWorkshop.mp4)|Zustandsautomat [![Zustandsautomat](https://github.com/ai-lab-science/LEGORoboticsPython/blob/master/Anleitungen/assets/DienstagVideo.png)](https://cps.unileoben.ac.at/wp/DienstagWorkshop1.mp4)| Regelung und Line Following [![Regelung und Line Following](https://github.com/ai-lab-science/LEGORoboticsPython/blob/master/Anleitungen/assets/MittwochVideo.png)](https://cps.unileoben.ac.at/wp/MittwochWorkshop1.mp4)| Objekte sortieren mit CV [![Objekte sortieren mit Computer Vision](https://github.com/ai-lab-science/LEGORoboticsPython/blob/master/Anleitungen/assets/DonnerstagVideo.png)](https://cps.unileoben.ac.at/wp/DonnerstagWorkshop1.mp4)| Rennen & Lieferung [![Rennen / Lieferung](https://github.com/ai-lab-science/LEGORoboticsPython/blob/master/Anleitungen/assets/FreitagVideo.png)](https://cps.unileoben.ac.at/wp/FreitagWorkshop.mp4) 
 
-Die Übersicht der Challenges der gestamten Woche ist [hier](https://docs.google.com/presentation/d/1x_CWw5qoZ-930bBC9982dZ9q80K4iDS1Qqf9k31roZs/edit#slide=id.p)! 
-
 ## Montag
 Am ersten Tag beginnt der Workshop mit einer Vorstellungsrunde. Anschließend erfolgt die Einführung in die Programmiersprache Python und in die Arbeit mit den EV3 Robotern.
 Danach werden die Roboter-Fahrzeuge optisch nach der belieben zusammengebaut. Wichtig für die erste Aufgabe ist die Monatge eines Ultraschallsensors an der Vorderseite des Roboters. Hierbei haben alle Roboter einen Differentialantrieb mit zwei Motoren.
@@ -54,6 +52,7 @@ Lernziel:
 
 ## Materialien
 * [Bauanleitung für den Robot Educator](https://education.lego.com/de-de/product-resources/mindstorms-ev3/downloads/bauanleitungen-programmbeschreibungen#bauanleitung-f%C3%BCr-den-robot-educator)
+* [Übersicht der Challenges](https://docs.google.com/presentation/d/1x_CWw5qoZ-930bBC9982dZ9q80K4iDS1Qqf9k31roZs/edit#slide=id.p)
 * [Lösungen für die Challenges](https://github.com/ai-lab-science/LEGORoboticsPython/tree/master/Templates/Solutions)
 
 <!--
