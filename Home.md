@@ -10,7 +10,7 @@ Die Übersicht der Challenges der gestamten Woche ist [hier](https://docs.google
 Am ersten Tag beginnt der Workshop mit einer Vorstellungsrunde. Anschließend erfolgt die Einführung in die Programmiersprache Python und in die Arbeit mit den EV3 Robotern.
 Danach werden die Roboter-Fahrzeuge optisch nach der belieben zusammengebaut. Wichtig für die erste Aufgabe ist die Monatge eines Ultraschallsensors an der Vorderseite des Roboters. Hierbei haben alle Roboter einen Differentialantrieb mit zwei Motoren.
 
-Nach der Einarbeitung mit dem Ultraschallsensor, soll die erste Challenge der Woche implementiert werden. Das Ziel besteht darin, so schnell wie möglich gerade an ein Hindernis (z.B. eine Wand) heran zu fahren und dabei mit dem kleinsten Abstand dazu stehen zu bleiben.
+Nach der Einarbeitung mit dem Ultraschallsensor, soll die erste Challenge der Woche implementiert werden. Das Ziel besteht darin, so schnell wie möglich gerade an ein Hindernis (z.B. eine Wand) heran zu fahren und dabei mit dem kleinsten Abstand dazu stehen zu bleiben. [Template: Hinderniserkennung](https://github.com/ai-lab-science/LEGORoboticsPython/blob/master/Templates/python_intro.py)
 
 Lernziel:
 * Python API für EV3 erkunden und anwenden
@@ -20,7 +20,7 @@ Lernziel:
 ## Dienstag
 Am Dienstag startet der Tag mit einem Vortrag zum Thema Mapping & Localization. Darauf folgt eine Einführung zu der Arbeit mit den Farbsensoren. Anschließend werden die Roboter mit einem Farbsensor, der vorne angebracht und nach unten gerichtet ist, erweitert.
 
-Die Tageschallenge ist dabei die Implementierung eines Zustandsautomaten. Die Roboter sollen ihren Arbeitsraum erkunden, Hindernissen ausweichen und beim Erreichen eines farblich markierten Zielorts stehen bleiben. 
+Die Tageschallenge ist dabei die Implementierung eines Zustandsautomaten. Die Roboter sollen ihren Arbeitsraum erkunden, Hindernissen ausweichen und beim Erreichen eines farblich markierten Zielorts stehen bleiben. [Template: Zustandsautomat](https://github.com/ai-lab-science/LEGORoboticsPython/blob/master/Templates/state_machine.py)
 
 Lernziel:
 * Aufbau und Funktion eines Zustandsautomaten
@@ -29,7 +29,7 @@ Lernziel:
 ## Mittwoch
 Am Mittwoch erfolgt ein Vortrag zum Thema Navigation & Pfadplanung. Es geht danach mit einem kurzen Einblick in die Odometrie, Kinematik und Regelung weiter. Die Roboter sollen nun mit jeweils zwei Farbsensoren ausgestattet werden, welche vorne angebracht und nach unten ausgerichtet werden sollen. 
 
-Nun sollen die Roboter in der Lage sein im Konvoi zu fahren. In dieser Challenge sollen die Roboter einer Linie folgen und zu dem voraus fahrenden Roboter einen konstanten Abstand behalten.
+Nun sollen die Roboter in der Lage sein im Konvoi zu fahren. In dieser Challenge sollen die Roboter einer Linie folgen und zu dem voraus fahrenden Roboter einen konstanten Abstand behalten. [Template: Konvoi](https://github.com/ai-lab-science/LEGORoboticsPython/blob/master/Templates/konvoi.py)
 
 Lernziel:
 * Implementierung von Line-Following
@@ -38,7 +38,7 @@ Lernziel:
 ## Donnerstag
 Am Donnerstag gibt es einen Vortrag zur Roboter-Kommunikation mit ROS, inder der Aufbau sowie Funktionsweis kurz vorgestellt wird. Als nächstes erfolgt eine Einführung in die Kamerasensoren. Anschließend muss der ROboter auch mit der Kamera erweitert werden.
 
-Die Tagesaufgabe ist hierbei das Sortieren von Objekten in einem Arbeitsraum (markieret durch eine Linie auf dem Boden). Beispielsweise müssen Würfel einer bestimmten Farbe detektiert und außerhab des Arbeitsraumes platziert werden, während andere nicht angerührt werden sollen. 
+Die Tagesaufgabe ist hierbei das Sortieren von Objekten in einem Arbeitsraum (markieret durch eine Linie auf dem Boden). Beispielsweise müssen Würfel einer bestimmten Farbe detektiert und außerhab des Arbeitsraumes platziert werden, während andere nicht angerührt werden sollen. [Template: Objektdetektion](https://github.com/ai-lab-science/LEGORoboticsPython/blob/master/Templates/camera_intro.py)
 
 Lernziel:
 * Verwendung eines Kamerasensors
@@ -47,7 +47,7 @@ Lernziel:
 ## Freitag
 Am letzten Tag ist der Vortrag über Robotisches Lernen. Nach einer kurzen Anleitung, wie eine Präsentation aufgebaut ist, erfolgt die Erstellung einer kleinen Präsentation über die Workshop-Woche und den gemeisterten Challenges. 
 
-Die letzte Challenge der Woche ist ein Rennen, um die schellste Lieferung eines Objekts auf einer festgelegten Strecke. Dabei sollen die Roboter einer Linie folgen, ein Objekt detektieren, es greifen oder schieben und dann zum Zielpunkt fahren. Hierbei sollen alle vorher gelernten Funktionalitäten implemtiert und auf die Anwendung optimiert werden.
+Die letzte Challenge der Woche ist ein Rennen, um die schellste Lieferung eines Objekts auf einer festgelegten Strecke. Dabei sollen die Roboter einer Linie folgen, ein Objekt detektieren, es greifen oder schieben und dann zum Zielpunkt fahren. Hierbei sollen alle vorher gelernten Funktionalitäten implemtiert und auf die Anwendung optimiert werden. [Template: ](https://github.com/ai-lab-science/LEGORoboticsPython/blob/master/Templates/color_sensor_intro.py)
 
 Lernziel:
 * Optimierung des Roboters und er Implemtierung auf die spezifische Aufgabenstellung
