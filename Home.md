@@ -52,6 +52,10 @@ Die letzte Challenge der Woche ist ein Rennen, um die schellste Lieferung eines 
 Lernziel:
 * Optimierung des Roboters und er Implemtierung auf die spezifische Aufgabenstellung
 
+## Materialien
+* [Bauanleitung für den Robot Educator](https://education.lego.com/de-de/product-resources/mindstorms-ev3/downloads/bauanleitungen-programmbeschreibungen#bauanleitung-f%C3%BCr-den-robot-educator)
+* [Lösungen für die Challenges](https://github.com/ai-lab-science/LEGORoboticsPython/tree/master/Templates/Solutions)
+
 <!--
 
 [Python-Intro-Template](https://github.com/rueckert/LEGORoboticsPython/blob/master/Templates/python_intro.py) | [Farbsensor-Template](https://github.com/rueckert/LEGORoboticsPython/blob/master/Templates/color_sensor_intro.py)<br>[Zustandsautomat-Template](https://github.com/rueckert/LEGORoboticsPython/blob/master/Templates/state_machine.py) | [Regelungs-Template](https://github.com/rueckert/LEGORoboticsPython/blob/master/Templates/konvoi.py)<br>[Leistungsmessung-Template](https://github.com/rueckert/LEGORoboticsPython/blob/master/Templates/Energy_Consumption_Template.py) | [Kamera-Template](https://github.com/rueckert/LEGORoboticsPython/blob/master/Templates/camera_intro.py)-->
