@@ -45,7 +45,7 @@ Lernziel:
 ## Freitag
 Am letzten Tag ist der Vortrag über Robotisches Lernen. Nach einer kurzen Anleitung, wie eine Präsentation aufgebaut ist, erfolgt die Erstellung einer kleinen Präsentation über die Workshop-Woche und den gemeisterten Challenges. 
 
-Die letzte Challenge der Woche ist ein Rennen, um die schellste Lieferung eines Objekts auf einer festgelegten Strecke. Dabei sollen die Roboter einer Linie folgen, ein Objekt detektieren, es greifen oder schieben und dann zum Zielpunkt fahren. Hierbei sollen alle vorher gelernten Funktionalitäten implemtiert und auf die Anwendung optimiert werden. [Template: ](https://github.com/ai-lab-science/LEGORoboticsPython/blob/master/Templates/color_sensor_intro.py)
+Die letzte Challenge der Woche ist ein Rennen, um die schellste Lieferung eines Objekts auf einer festgelegten Strecke. Dabei sollen die Roboter einer Linie folgen, ein Objekt detektieren, es greifen oder schieben und dann zum Zielpunkt fahren. Hierbei sollen alle vorher gelernten Funktionalitäten implemtiert und auf die Anwendung optimiert werden. [Template: Rennen/Lieferung](https://github.com/ai-lab-science/LEGORoboticsPython/blob/master/Templates/color_sensor_intro.py)
 
 Lernziel:
 * Optimierung des Roboters und er Implemtierung auf die spezifische Aufgabenstellung
